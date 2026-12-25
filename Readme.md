@@ -2,7 +2,7 @@
 
 Welcome to this technology demonstrator where we setup a 3 node HiveMQ cluster along with a HA proxy that acts as a load balancer and single IP entrypoint to this cluster. 
 
-![Alt text](images/HAproxy_graphics_v1.png?raw=true "scenaria")
+![Alt text](images/HAproxy_graphics_v1.png?raw=true "scenario")
 
 
 
@@ -18,7 +18,7 @@ Start by cloning this repo to your docker and docker compose enabled platform an
     </transport>
     <discovery>
         <broadcast>
-            <!-- replace this IP with the broacast IP address of your subnet -->
+            <!-- replace this IP with the broadcast IP address of your subnet -->
         </broadcast>
     </discovery>
 </cluster>
@@ -42,7 +42,7 @@ If you run a `docker ps` the output will show 3 HiveMQ nodes running along with 
 ![Alt text](images/Docker-PS-all.png?raw=true "LB all Up!")
 
 Checkout: http://0.0.0.0:8404/stats 
-Are all nodes detected by the loadbalancer ?
+Are all nodes detected by the load balancer?
 
 ![Alt text](images/LB-allup.png?raw=true "LB all Up!")
 
@@ -54,8 +54,8 @@ Are all nodes running and formed a cluster as shown in the HiveMQ Control center
 HiveMQ CLI tools
 https://www.hivemq.com/blog/mqtt-cli/
 
-Test with :
-`Mqtt sub -h 0.0.0.0   -t "testtopic"` in a seperate CLI window
+Test with:
+`Mqtt sub -h 0.0.0.0   -t "testtopic"` in a separate CLI window
 and 
 `Mqtt pub -h 0.0.0.0 -m "test" -t "testtopic"`
 
